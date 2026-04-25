@@ -1,0 +1,261 @@
+/* General Body Styles */
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #0f4b26;
+  color: #faf8f8;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #000000;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header */
+.header {
+  background-color: #012b12;
+  color: #0c0c0c;
+  padding: 25px 40px;
+  border-bottom: 1px solid #444;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode .header {
+  background-color: #1f1f1f;
+  border-bottom: 1px solid #333;
+}
+
+.header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo a {
+  font-weight: bold;
+  font-size: 1.8em;
+  color: #faf9f9;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  padding: 0 15px;
+  font-size: 1.1em;
+  font-weight: 500;
+  color: #eeeeee;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #eff2f3;
+}
+
+.title-boxed {
+  border: 2px solid #000000;
+  background-color: #0c0c0c;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-style: oblique;
+  display: inline-block;
+}
+
+.title-text {
+  border: 2px solid #00000010;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+body {
+  background-color: #e2e2e2;
+  color: #000000;
+}
+
+/* Efek Judul Dikotakin */
+.title-boxed {
+  display: inline-block;
+  border: 3px solid var(--primary-green);
+  padding: 0.5rem 1.5rem;
+  border-radius: 12px;
+  background-color: rgb(253, 252, 252);
+  color: var(--primary-green);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 4px 4px 0px var(--primary-green);
+}
+
+/* Styling Input agar seragam */
+.input-field {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.input-field:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+
+/* Theme Switcher */
+.theme-switcher {
+  background-color: #444;
+  color: #ffffff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+body.dark-mode .theme-switcher {
+  background-color: #555;
+}
+
+/* Main Content */
+main {
+  flex: 1;
+  max-width: 960px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+main h1 {
+  color: #020202;
+  text-align: center;
+  border-bottom: none;
+  font-size: 3em;
+}
+
+body.dark-mode main h1 {
+  color: #fdf9f9;
+}
+
+.main-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.subtitle {
+  font-size: 1.2em;
+  color: #ac600b;
+  margin-top: -10px;
+  font-style: oblique;
+  font-size: larger;
+  font-weight: bolder;
+}
+
+body.dark-mode .subtitle {
+  color: #aaa;
+}
+
+/* Post List */
+.post-list .post-item {
+  background-color: #fff;
+  border: 1px solid #f7f4f4;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease;
+}
+
+body.dark-mode .post-list .post-item {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+.post-list .post-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.post-list .post-item h2 a {
+  color: #000000;
+  font-size: 1.5em;
+}
+
+body.dark-mode .post-list .post-item h2 a {
+  color: #eee;
+}
+
+.post-list .post-item p {
+  color: #666;
+}
+
+body.dark-mode .post-list .post-item p {
+  color: #aaa;
+}
+
+/* Post Detail */
+.post-detail {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+body.dark-mode .post-detail {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+.post-detail .meta {
+  color: #707070;
+  font-size: 0.9em;
+  margin-bottom: 20px;
+}
+
+body.dark-mode .post-detail .meta {
+  color: #aaa;
+}
+
+.post-detail .content {
+  margin-top: 20px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background-color: #f8f9fa; /* Warna cerah untuk footer */
+  color: #020202; /* Warna teks gelap */
+  text-align: center;
+  padding: 15px 0;
+  width: 100%;
+  margin-top: auto;
+  border-top: 1px solid #ddd;
+}
+
+body.dark-mode .footer {
+  background-color: #1f1f1f;
+  color: #eee;
+  border-top: 1px solid #333;
+}
